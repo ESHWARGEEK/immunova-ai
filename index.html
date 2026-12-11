@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071522">
+  <meta name="description" content="IMMUNOVA AI — an AI-enabled research platform concept for prioritising next-generation cancer vaccine adjuvant candidates.">
+  <title>IMMUNOVA AI — Turning scientific intelligence into hope</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#071522;--bg2:#0a1d2b;--panel:#102838;--panel2:#0d2433;--ink:#f2f7f8;--muted:#a9bdc6;--teal:#56e0c2;--teal2:#9af3df;--line:rgba(183,220,225,.15);--gold:#e4c78c;--max:1160px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    h1,h2,h3,.brand{font-family:Manrope,sans-serif;letter-spacing:-.035em;line-height:1.12}
+    a{color:inherit;text-decoration:none} button{font:inherit}
+    .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .topline{height:3px;background:linear-gradient(90deg,transparent,var(--teal),#8aa9ff,transparent)}
+    header{position:sticky;top:0;z-index:20;background:rgba(7,21,34,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:11px;font-size:17px;font-weight:800;letter-spacing:.08em}
+    .mark{width:35px;height:35px;border:1px solid rgba(86,224,194,.6);border-radius:11px;display:grid;place-items:center;color:var(--teal);font-size:19px;background:linear-gradient(145deg,rgba(86,224,194,.15),rgba(86,224,194,.02))}
+    .brand small{display:block;color:var(--muted);font:500 9px "DM Sans";letter-spacing:.22em;margin-top:2px}
+    .links{display:flex;gap:25px;align-items:center;color:#c0d0d5;font-size:12px}
+    .links a:hover,.links a.active{color:var(--teal)}
+    .nav-cta,.btn{border:1px solid rgba(86,224,194,.55);border-radius:7px;padding:12px 17px;color:var(--teal);font-weight:700;font-size:12px;letter-spacing:.02em;transition:.2s}
+    .nav-cta:hover,.btn:hover{background:var(--teal);color:#06202a;transform:translateY(-2px)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:8px;padding:8px 11px}
+    .eyebrow{display:flex;align-items:center;gap:10px;color:var(--teal);font-size:10px;text-transform:uppercase;letter-spacing:.2em;font-weight:700}
+    .eyebrow:before{content:"";width:24px;height:1px;background:var(--teal)}
+    .hero{position:relative;overflow:hidden;padding:100px 0 90px;background:radial-gradient(ellipse at 77% 42%,rgba(38,155,145,.17),transparent 38%),linear-gradient(180deg,#091b29 0%,var(--bg) 100%)}
+    .hero:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;background-image:linear-gradient(rgba(180,230,230,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(180,230,230,.07) 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(90deg,transparent,black)}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.04fr .96fr;gap:50px;align-items:center}
+    h1{font-size:clamp(43px,6.1vw,76px);margin:23px 0 22px;max-width:720px}
+    h1 span{color:var(--teal)}
+    .lead{font-size:17px;color:#bfd0d5;max-width:560px;line-height:1.8}
+    .hero-actions{display:flex;gap:13px;align-items:center;margin-top:32px;flex-wrap:wrap}
+    .btn.primary{background:var(--teal);color:#06202a}
+    .btn.secondary{border-color:var(--line);color:#d8e5e8}
+    .micro{color:#829ba5;font-size:11px;margin-top:20px}
+    .visual{position:relative;min-height:450px;display:grid;place-items:center}
+    .orb{width:min(410px,90%);aspect-ratio:1;border-radius:50%;border:1px solid rgba(86,224,194,.28);background:radial-gradient(circle at 50% 50%,rgba(86,224,194,.15),rgba(17,58,71,.18) 48%,transparent 69%);position:relative;display:grid;place-items:center;box-shadow:0 0 100px rgba(48,201,174,.08)}
+    .orb:before,.orb:after{content:"";position:absolute;border:1px solid rgba(86,224,194,.25);border-radius:50%;inset:9%;transform:rotateX(66deg) rotateZ(-24deg)}
+    .orb:after{inset:18%;transform:rotateX(66deg) rotateZ(42deg)}
+    .core{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#b1ffed,#39bfa9 36%,#124c57 72%);box-shadow:0 0 70px rgba(86,224,194,.32);color:#06232c;font-size:36px;font-weight:800}
+    .node{position:absolute;width:62px;height:62px;border:1px solid rgba(86,224,194,.45);border-radius:18px;background:rgba(10,33,46,.92);display:grid;place-items:center;color:var(--teal);font-size:21px;box-shadow:0 15px 40px #03101a}
+    .n1{top:12%;left:17%}.n2{right:7%;top:32%}.n3{bottom:12%;left:25%}.n4{right:22%;bottom:8%}
+    .float-label{position:absolute;padding:9px 13px;border:1px solid var(--line);background:rgba(8,28,41,.9);border-radius:8px;color:#c2d4d8;font-size:10px;letter-spacing:.08em}
+    .fl1{top:8%;right:2%}.fl2{bottom:10%;right:0}
+    .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#091b29}
+    .trust-inner{display:flex;justify-content:space-between;gap:25px;align-items:center;padding:22px 0;color:#9eb3ba;font-size:11px;flex-wrap:wrap}
+    .trust strong{color:#e4eeee;font-weight:600}
+    section{padding:105px 0}
+    .section-head{max-width:720px;margin-bottom:48px}
+    .section-head h2{font-size:clamp(32px,4vw,48px);margin:17px 0}
+    .section-head p{color:var(--muted);font-size:15px;max-width:650px}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+    .science-card{background:linear-gradient(145deg,#102d3b,#0a1e2b);border:1px solid var(--line);border-radius:18px;padding:30px;position:relative;overflow:hidden}
+    .science-card:after{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(86,224,194,.12);border-radius:50%;right:-100px;top:-100px;box-shadow:0 0 0 25px rgba(86,224,194,.025),0 0 0 55px rgba(86,224,194,.02)}
+    .flow{display:grid;grid-template-columns:1fr 34px 1fr 34px 1fr;align-items:center;gap:7px;margin:26px 0;position:relative;z-index:1}
+    .flow-box{min-height:110px;border:1px solid rgba(86,224,194,.25);border-radius:12px;padding:13px 9px;text-align:center;background:rgba(5,20,30,.35);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:7px}
+    .flow-box b{font-size:11px}.flow-box small{color:var(--muted);font-size:9px;line-height:1.4}
+    .flow-icon{font-size:23px;color:var(--teal)}.arrow{color:var(--teal);text-align:center}
+    .note{font-size:11px;color:#8da7af;position:relative;z-index:1}
+    .copy h3{font-size:25px;margin:0 0 14px}.copy p{color:var(--muted);font-size:14px}
+    .pill-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+    .pill{border:1px solid var(--line);border-radius:50px;padding:7px 12px;color:#c4d5d9;font-size:10px}
+    .dark-section{background:#091b29;border-block:1px solid var(--line)}
+    .platform-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .feature{padding:25px 22px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(150deg,rgba(17,47,63,.85),rgba(9,27,41,.6));min-height:225px}
+    .feature .num{color:var(--teal);font-size:11px;letter-spacing:.15em}
+    .feature h3{font-size:17px;margin:26px 0 10px}.feature p{font-size:12px;color:var(--muted);line-height:1.7}
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:48px;border-top:1px solid var(--line)}
+    .step{padding:23px 22px 0 0;position:relative}.step:before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;background:var(--teal);border-radius:50%;box-shadow:0 0 15px var(--teal)}
+    .step b{font-size:12px}.step p{color:var(--muted);font-size:11px}
+    .research-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+    .research-visual{min-height:330px;border:1px solid var(--line);border-radius:18px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 48%,rgba(86,224,194,.22),transparent 32%),linear-gradient(145deg,#102d3c,#071522);display:grid;place-items:center}
+    .helix{width:210px;height:260px;position:relative}
+    .helix:before,.helix:after{content:"";position:absolute;inset:0;border:4px solid transparent;border-left-color:var(--teal);border-right-color:#6b91c8;border-radius:50%;transform:rotateY(58deg) rotateZ(25deg)}
+    .helix:after{transform:rotateY(-58deg) rotateZ(-25deg);border-left-color:#6b91c8;border-right-color:var(--teal)}
+    .research-visual span{position:absolute;font-size:10px;letter-spacing:.15em;color:#b8d2d7}
+    .rv1{top:25px;left:25px}.rv2{bottom:25px;right:25px}
+    .research-list{display:grid;gap:18px}.research-item{display:flex;gap:15px;align-items:flex-start}
+    .research-item i{font-style:normal;width:34px;height:34px;border-radius:10px;border:1px solid rgba(86,224,194,.3);display:grid;place-items:center;color:var(--teal);flex-shrink:0}
+    .research-item b{font-size:13px}.research-item p{margin:4px 0 0;color:var(--muted);font-size:12px}
+    .market-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .market-card{padding:27px;border:1px solid var(--line);border-radius:14px;background:var(--panel2)}
+    .market-card h3{font-size:17px;margin:0 0 12px}.market-card p{color:var(--muted);font-size:12px}
+    .market-card .tag{font-size:9px;color:var(--teal);letter-spacing:.14em;text-transform:uppercase}
+    .caveat{margin-top:22px;padding:15px 18px;border-left:2px solid var(--gold);background:rgba(228,199,140,.06);color:#c8c0aa;font-size:11px}
+    .business-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+    .revenue-list{display:grid;gap:13px}
+    .revenue{display:flex;justify-content:space-between;gap:20px;padding:17px 0;border-bottom:1px solid var(--line)}
+    .revenue b{font-size:13px}.revenue span{font-size:12px;color:var(--teal);text-align:right}
+    .invest-card{padding:32px;border-radius:17px;background:linear-gradient(145deg,#123b46,#0d2635);border:1px solid rgba(86,224,194,.3)}
+    .invest-card .amount{font:800 48px Manrope;color:var(--teal);letter-spacing:-.06em}
+    .invest-card p{color:#c1d3d8;font-size:12px}
+    .allocation{height:10px;border-radius:10px;overflow:hidden;display:flex;margin:22px 0 15px;background:#1a3b49}
+    .allocation span:nth-child(1){width:50%;background:#56e0c2}.allocation span:nth-child(2){width:20%;background:#6f9fd2}.allocation span:nth-child(3){width:15%;background:#d6bd83}.allocation span:nth-child(4){width:15%;background:#9c85bd}
+    .legend{display:grid;grid-template-columns:1fr 1fr;gap:10px;color:#c3d3d7;font-size:10px}
+    .legend i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px;background:var(--teal)}
+    .legend div:nth-child(2) i{background:#6f9fd2}.legend div:nth-child(3) i{background:#d6bd83}.legend div:nth-child(4) i{background:#9c85bd}
+    .roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .quarter{border:1px solid var(--line);border-radius:13px;padding:21px;background:linear-gradient(150deg,#102b3a,#0b202e)}
+    .quarter small{color:var(--teal);letter-spacing:.15em;font-size:10px}.quarter h3{font-size:16px;margin:14px 0 8px}.quarter p{font-size:11px;color:var(--muted)}
+    .finance{margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .metric{padding:22px;border:1px solid var(--line);border-radius:12px;background:#0a1d2a}
+    .metric small{font-size:10px;color:var(--muted)}.metric strong{display:block;font:700 28px Manrope;margin:8px 0;color:#f1f7f8}.metric em{font-size:10px;color:var(--teal);font-style:normal}
+    .contact{background:radial-gradient(ellipse at 75% 30%,rgba(38,155,145,.15),transparent 42%),#091b29;border-block:1px solid var(--line)}
+    .contact-grid{display:grid;grid-template-columns:1fr .8fr;gap:70px;align-items:center}
+    .contact h2{font-size:clamp(34px,4vw,52px);margin:17px 0}
+    .contact p{color:var(--muted);font-size:14px;max-width:520px}
+    .contact-panel{border:1px solid var(--line);border-radius:16px;background:rgba(12,37,52,.75);padding:28px}
+    label{display:block;color:#b8cbd0;font-size:11px;margin:13px 0 6px}
+    input,textarea,select{width:100%;border:1px solid rgba(183,220,225,.2);background:#071a27;color:white;border-radius:7px;padding:12px;font:12px "DM Sans";outline:none}
+    input:focus,textarea:focus{border-color:var(--teal)}textarea{min-height:95px;resize:vertical}
+    .contact-panel button{margin-top:17px;width:100%;cursor:pointer}
+    footer{padding:34px 0;color:#829ba5;font-size:10px}
+    .foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+    .foot a{color:#b7c9ce}.foot a:hover{color:var(--teal)}
+    .disclaimer{max-width:850px;margin-top:18px;line-height:1.7}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:900px){.links{gap:13px}.links a{font-size:10px}.hero-grid{gap:20px}.platform-grid{grid-template-columns:repeat(2,1fr)}.two-col,.research-grid,.business-grid,.contact-grid{gap:35px}}
+    @media(max-width:700px){.wrap{width:min(100% - 34px,var(--max))}.nav{height:68px}.menu{display:block}.links{display:none;position:absolute;top:68px;left:0;right:0;padding:20px 24px 24px;background:#081a28;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.links a{font-size:13px}.nav-cta{display:none}.hero{padding:70px 0 55px}.hero-grid,.two-col,.research-grid,.business-grid,.contact-grid{grid-template-columns:1fr}.visual{min-height:340px;order:-1}.orb{width:300px}.core{width:110px;height:110px}.node{width:48px;height:48px;border-radius:14px}.float-label{font-size:8px}section{padding:72px 0}.flow{grid-template-columns:1fr;gap:9px}.arrow{transform:rotate(90deg)}.flow-box{min-height:78px}.platform-grid,.market-grid,.roadmap,.finance{grid-template-columns:1fr 1fr}.process{grid-template-columns:1fr 1fr;row-gap:22px}.contact-grid{gap:25px}}
+    @media(max-width:430px){.platform-grid,.market-grid,.roadmap,.finance{grid-template-columns:1fr}.process{grid-template-columns:1fr 1fr}.trust-inner{gap:12px}.trust-inner span{width:45%}.hero h1{font-size:43px}.legend{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="IMMUNOVA AI home"><span class="mark">✳</span><span>IMMUNOVA AI<small>INTELLIGENCE FOR IMMUNOLOGY</small></span></a>
+    <button class="menu" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="links" id="navLinks" aria-label="Main navigation">
+      <a href="#science">The Science</a><a href="#technology">Technology</a><a href="#research">Research</a><a href="#business">Business</a><a href="#investors">Investors</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">START A CONVERSATION ↗</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <div class="eyebrow">AI × IMMUNOLOGY × DISCOVERY</div>
+      <h1>Turning scientific intelligence <span>into hope.</span></h1>
+      <p class="lead">We are building an AI-enabled research platform to help scientists identify and prioritise promising adjuvant candidates for next-generation cancer vaccines.</p>
+      <div class="hero-actions"><a class="btn primary" href="#technology">Explore the platform ↗</a><a class="btn secondary" href="#investors">View our roadmap</a></div>
+      <div class="micro">An early-stage research venture concept · Built for collaboration with scientists</div>
+    </div>
+    <div class="visual reveal" aria-label="Abstract illustration representing AI and immune science">
+      <div class="orb"><div class="core">AI</div><div class="node n1">⌘</div><div class="node n2">◉</div><div class="node n3">✧</div><div class="node n4">＋</div></div>
+      <div class="float-label fl1">COMPUTATIONAL DISCOVERY</div><div class="float-label fl2">HUMAN-LED VALIDATION</div>
+    </div>
+  </div>
+</section>
+<div class="trust"><div class="wrap trust-inner"><strong>RESEARCH-LED BY DESIGN</strong><span>AI-assisted prioritisation</span><span>Immunology-informed</span><span>Experimental validation</span><span>Responsible translation</span></div></div>
+
+<section id="science">
+  <div class="wrap two-col">
+    <div class="section-head reveal"><div class="eyebrow">01 / THE SCIENCE</div><h2>Giving the immune system a clearer signal.</h2><p>Cancer vaccines aim to help the immune system recognise tumour-associated targets. Adjuvants can strengthen the immune response to vaccine antigens, but identifying suitable candidates and translating them into clinical use remains challenging.</p></div>
+    <div class="science-card reveal">
+      <div class="eyebrow">A SIMPLIFIED CONCEPT</div>
+      <div class="flow">
+        <div class="flow-box"><div class="flow-icon">◈</div><b>Vaccine antigen</b><small>Provides a target for immune recognition</small></div><div class="arrow">→</div>
+        <div class="flow-box"><div class="flow-icon">✳</div><b>Adjuvant</b><small>Can enhance the immune response</small></div><div class="arrow">→</div>
+        <div class="flow-box"><div class="flow-icon">◎</div><b>Immune activation</b><small>Antigen presentation and T-cell response</small></div>
+      </div>
+      <p class="note">Conceptual illustration only. The actual response depends on the vaccine, adjuvant, tumour context and patient biology.</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark-section" id="technology">
+  <div class="wrap">
+    <div class="section-head reveal"><div class="eyebrow">02 / OUR TECHNOLOGY</div><h2>From vast data to focused research questions.</h2><p>IMMUNOVA AI is designed as a decision-support workflow. It helps research teams organise evidence, compare candidate profiles and prioritise what should be tested next—not replace laboratory science.</p></div>
+    <div class="platform-grid">
+      <article class="feature reveal"><span class="num">01 — DISCOVER</span><h3>Data integration</h3><p>Bring together relevant published research, curated compound information and biological target knowledge in a traceable workspace.</p></article>
+      <article class="feature reveal"><span class="num">02 — PREDICT</span><h3>Computational screening</h3><p>Explore candidate–target relationships and use suitable predictive models to support virtual screening and candidate ranking.</p></article>
+      <article class="feature reveal"><span class="num">03 — PRIORITISE</span><h3>Evidence & risk review</h3><p>Present predicted properties, uncertainty and available safety evidence so scientists can review trade-offs before selecting candidates.</p></article>
+      <article class="feature reveal"><span class="num">04 — VALIDATE</span><h3>Experimental hand-off</h3><p>Prepare prioritised research hypotheses for qualified laboratory partners to assess using appropriate experimental methods.</p></article>
+    </div>
+    <div class="process reveal">
+      <div class="step"><b>Input</b><p>Curated datasets and published evidence</p></div><div class="step"><b>Model</b><p>Screening, prediction and transparent ranking</p></div><div class="step"><b>Review</b><p>Scientific interpretation and uncertainty checks</p></div><div class="step"><b>Test</b><p>Independent preclinical validation</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap research-grid">
+    <div class="research-visual reveal"><span class="rv1">IMMUNE SIGNALING</span><div class="helix"></div><span class="rv2">COMPUTATIONAL BIOLOGY</span></div>
+    <div class="reveal">
+      <div class="eyebrow">03 / RESEARCH & INNOVATION</div><h2 style="font-size:clamp(32px,4vw,46px);margin:17px 0">Grounded in emerging science. Honest about what remains unknown.</h2>
+      <p style="color:var(--muted);font-size:14px">A 2024 review in <em>Frontiers in Immunology</em> describes how AI methods may support adjuvant screening, molecular design, property prediction and drug repurposing. It also highlights translation barriers, data limitations, safety and the need for validation.</p>
+      <div class="research-list">
+        <div class="research-item"><i>⌕</i><div><b>Explore relevant immune pathways</b><p>Research areas discussed in the literature include TLR-family pathways and STING signalling.</p></div></div>
+        <div class="research-item"><i>◌</i><div><b>Make predictions reviewable</b><p>Show supporting evidence, model confidence and gaps instead of presenting predictions as facts.</p></div></div>
+        <div class="research-item"><i>✓</i><div><b>Keep validation central</b><p>Computational prioritisation is an early research step; laboratory and subsequent clinical evaluation are separate requirements.</p></div></div>
+      </div>
+      <div class="pill-row"><span class="pill">Virtual screening</span><span class="pill">Property prediction</span><span class="pill">Drug repurposing</span><span class="pill">Human-led review</span></div>
+      <p class="micro">Scientific basis: Zhang et al. (2024), “Revolutionizing adjuvant development: harnessing AI for next-generation cancer vaccines,” <em>Frontiers in Immunology</em>, 15:1438030. DOI: 10.3389/fimmu.2024.1438030.</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark-section" id="business">
+  <div class="wrap">
+    <div class="section-head reveal"><div class="eyebrow">04 / BUSINESS MODEL</div><h2>Built to collaborate with the research ecosystem.</h2><p>Our proposed model is business-to-business: provide computational research support to organisations developing or studying therapeutic cancer vaccines and adjuvants.</p></div>
+    <div class="market-grid">
+      <article class="market-card reveal"><span class="tag">CUSTOMER 01</span><h3>Biotechnology companies</h3><p>Candidate screening and research prioritisation for teams with focused discovery programmes.</p></article>
+      <article class="market-card reveal"><span class="tag">CUSTOMER 02</span><h3>Academic institutes</h3><p>Research collaborations that connect computational analysis with immunology expertise.</p></article>
+      <article class="market-card reveal"><span class="tag">CUSTOMER 03</span><h3>Pharma & translational teams</h3><p>Structured evidence reviews and project-based computational support for early research decisions.</p></article>
+    </div>
+    <div class="business-grid" style="margin-top:45px">
+      <div class="reveal"><h3 style="font-size:22px">Potential revenue streams</h3><div class="revenue-list"><div class="revenue"><b>Project-based screening</b><span>Illustrative: €40,000 / project</span></div><div class="revenue"><b>Platform subscription</b><span>Illustrative: €20,000 / year</span></div><div class="revenue"><b>Custom research partnership</b><span>Illustrative: from €50,000</span></div><div class="revenue"><b>Data & evidence analysis</b><span>Illustrative: €10,000 / engagement</span></div></div></div>
+      <div class="reveal"><h3 style="font-size:22px">Where we sit in the landscape</h3><p style="color:var(--muted);font-size:13px">The wider computational drug-discovery landscape includes companies such as Insilico Medicine, Recursion and Exscientia. They are useful adjacent benchmarks for AI-enabled discovery, not verified direct competitors in cancer-vaccine adjuvant discovery. IMMUNOVA AI’s proposed niche is focused on adjuvant research workflows.</p><div class="caveat">All pricing and market positioning on this concept website are planning assumptions for an academic startup pitch. They are not customer quotes, validated market rates or existing commercial contracts.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="investors">
+  <div class="wrap">
+    <div class="section-head reveal"><div class="eyebrow">05 / INVESTOR RELATIONS</div><h2>A disciplined first year. A measurable path to proof.</h2><p>The first year is focused on building a credible prototype, securing research collaborators and testing whether the workflow creates value for early users.</p></div>
+    <div class="roadmap">
+      <article class="quarter reveal"><small>MONTHS 01–03</small><h3>Build the foundation</h3><p>Form the core team, define the initial use case, map data sources and establish scientific and technical advisers.</p></article>
+      <article class="quarter reveal"><small>MONTHS 04–06</small><h3>Prototype the platform</h3><p>Develop a minimum viable workflow for evidence organisation, virtual screening and candidate prioritisation.</p></article>
+      <article class="quarter reveal"><small>MONTHS 07–09</small><h3>Test & learn</h3><p>Run retrospective evaluations and arrange independent laboratory feasibility work with qualified partners.</p></article>
+      <article class="quarter reveal"><small>MONTHS 10–12</small><h3>Prepare to partner</h3><p>Refine the platform, document results and seek pilot collaborations with research organisations.</p></article>
+    </div>
+    <div class="business-grid" style="margin-top:45px;align-items:stretch">
+      <div class="reveal"><h3 style="font-size:22px">Illustrative first-year plan</h3><div class="finance">
+        <div class="metric"><small>Operating budget</small><strong>€450k</strong><em>Planning estimate</em></div>
+        <div class="metric"><small>Target seed raise</small><strong>€500k</strong><em>Proposed funding ask</em></div>
+        <div class="metric"><small>Year-one revenue</small><strong>€120k</strong><em>Illustrative target</em></div>
+      </div><div class="caveat">These figures are hypothetical pitch assumptions, not audited forecasts or commitments. Year one is expected to be investment-led; profitability is not assumed.</div></div>
+      <div class="invest-card reveal"><div class="eyebrow">PROPOSED USE OF FUNDS</div><div class="amount">€500,000</div><p>Indicative seed funding request to support the first year of development and working capital.</p><div class="allocation"><span></span><span></span><span></span><span></span></div><div class="legend"><div><i></i>50% Team & research</div><div><i></i>20% AI & computing</div><div><i></i>15% Lab validation</div><div><i></i>15% Legal, operations & contingency</div></div></div>
+    </div>
+    <div style="margin-top:42px" class="reveal"><h3 style="font-size:20px">Illustrative three-year financial scenario</h3><div class="finance">
+      <div class="metric"><small>YEAR 1 · REVENUE / COSTS</small><strong>€120k / €450k</strong><em>–€330k operating result</em></div>
+      <div class="metric"><small>YEAR 2 · REVENUE / COSTS</small><strong>€350k / €500k</strong><em>–€150k operating result</em></div>
+      <div class="metric"><small>YEAR 3 · REVENUE / COSTS</small><strong>€850k / €700k</strong><em>€150k operating result</em></div>
+    </div><p class="micro">Scenario only. Revenue depends on customer discovery, pilot conversion, project delivery and future financing. No profitability or clinical milestone is guaranteed.</p></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal"><div class="eyebrow">06 / CONTACT & COLLABORATION</div><h2>Better questions begin with collaboration.</h2><p>We welcome conversations with researchers, immunologists, computational scientists, biotechnology teams and potential project collaborators.</p><p class="micro">IMMUNOVA AI is presented here as an early-stage startup concept for academic and project-planning purposes.</p></div>
+    <form class="contact-panel reveal" id="contactForm">
+      <div class="eyebrow">LET’S CONNECT</div>
+      <label for="name">Your name</label><input id="name" name="name" placeholder="Name" required>
+      <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+      <label for="interest">I’m interested in</label><select id="interest" name="interest"><option>Research collaboration</option><option>Scientific advisory</option><option>Technology partnership</option><option>Investment discussion</option><option>Other</option></select>
+      <label for="message">Message</label><textarea id="message" name="message" placeholder="Tell us briefly what you have in mind..." required></textarea>
+      <button class="btn primary" type="submit">Prepare email ↗</button>
+      <p class="micro" id="formNote">This demo opens your email app; it does not store or transmit form data.</p>
+    </form>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><div class="foot"><a class="brand" href="#home"><span class="mark">✳</span><span>IMMUNOVA AI<small>INTELLIGENCE FOR IMMUNOLOGY</small></span></a><span>© <span id="year"></span> IMMUNOVA AI · Concept website</span><span><a href="#home">Back to top ↑</a></span></div>
+  <p class="disclaimer">Important: IMMUNOVA AI is an early-stage concept, not an operating clinical or pharmaceutical company. The platform described is proposed and has not been represented as built, clinically validated or approved. AI-generated rankings are research hypotheses and require independent scientific review and experimental validation. This website does not provide medical advice, diagnose disease or recommend treatments. Financial figures are illustrative assumptions prepared for a startup pitch.</p>
+  <p class="micro">Scientific reference: Zhang W-Y, Zheng X-L, Coghi PS, et al. (2024). Revolutionizing adjuvant development: harnessing AI for next-generation cancer vaccines. <em>Frontiers in Immunology</em>, 15:1438030. <a href="https://doi.org/10.3389/fimmu.2024.1438030" target="_blank" rel="noopener">Read the review ↗</a></p>
+</div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn'), navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'✕':'☰';});
+  navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰';}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target);}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  document.getElementById('contactForm').addEventListener('submit',e=>{
+    e.preventDefault();const f=new FormData(e.target);
+    const subject=encodeURIComponent('IMMUNOVA AI — '+f.get('interest'));
+    const body=encodeURIComponent('Name: '+f.get('name')+'\nEmail: '+f.get('email')+'\nInterest: '+f.get('interest')+'\n\n'+f.get('message'));
+    document.getElementById('formNote').textContent='Your email app should open with a prepared message. Add a recipient address before sending.';
+    window.location.href='mailto:?subject='+subject+'&body='+body;
+  });
+</script>
+</body>
+</html>
